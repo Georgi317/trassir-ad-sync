@@ -23,40 +23,20 @@ Remove-Module TrassirModule
 Import-Module -Name C:\DSSL\Desktop\PowerShell\Trassir\TrassirModule.psm1 -Force
 
 $listOfServersUri = @(
-    "https://nvr.rnd.pr-lg.ru:8080",
-    "https://nvr-bat1.bat.pr-lg.ru:8080",
-    "https://nvr-bat4.bat.pr-lg.ru:8080",
-    "https://nvr.krd.pr-lg.ru:8080",
-    "https://nvr.krdldc.pr-lg.ru:8080",
-    "https://nvr.st.pr-lg.ru:8080",
-    "https://nvr.vlg.pr-lg.ru:8080",
-    "https://nvr.kmv.pr-lg.ru:8080",
-    "https://nvr.vrn.pr-lg.ru:8080",
-    "https://nvr.msk.pr-lg.ru:8080",
-    "https://nvr.ast.pr-lg.ru:8080",
-    "https://nvr.nvr.pr-lg.ru:8080",
-    "https://nvr.sch.pr-lg.ru:8080",
-    "https://nvr.smf.pr-lg.ru:8080",
-    "https://nvr.mkp.pr-lg.ru:8080",
-    "https://nvr.vkz.pr-lg.ru:8080",
-    "https://nvr.mhk.pr-lg.ru:8080",
-    "https://nvr.krp.pr-lg.ru:8080",
-    "https://nvr.rnd.belorus.pr-lg.ru:8080",
-    "https://nvr.rnd.dovator.pr-lg.ru:8080",
-    "https://nvr.anp.pr-lg.ru:8080"
+    "https://ВАШ IP ИЛИ DNS регистратора Trassir:8080",
 )
 
 #пароль на SDK
 $trassirSDKpassword = "Fsb8WncNc3oJWEmWOAQs"
 
 #пользователи которых нельзя трогать
-$excludedUsers = @("Admin", "Script", "Operator", "Demo", "user_add", "robot.trassir","m.shekhovtsov", "s.soyusnov", "n.yushka") 
+$excludedUsers = @("Admin", "Script", "Operator", "Demo", "user_add", "robot.trassir") 
 
 #провер¤емый пользователь
-$changeUserName = "k.derii"
+$changeUserName = "Login"
 
 #новый пароль
-$newPass = "qu8hpXPhq"
+$newPass = "Pass пользователя"
 
 #хеш-таблица с изменёнными пользовател¤ми
 $changeUsers = @{}
