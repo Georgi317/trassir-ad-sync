@@ -5,16 +5,16 @@ $watch.Start()
 #удаляем модуль Трассира
 Remove-Module TrassirModule
 #импортируем модуль трасира
-Import-Module -Name C:\Users\m.shekhovtsov\Desktop\PowerShell\Trassir\TrassirModule.psm1 -Force
+Import-Module -Name C:\Укажите путь к модулю\TrassirModule.psm1 -Force
 
 #фильтр поиска групп со всеми объектами трассира в AD
-$OUserversGroups = "OU=Trassir,OU=Groups,DC=profit,DC=local"
+$OUserversGroups = "OU=Trassir,OU=Groups,DC=ваш домен,DC=ваш домен"
 
 #фильтр поиска групп с камерами в AD
-$OUusers = "OU=ProfitUsers,DC=profit,DC=local"
+$OUusers = "OU=ProfitUsers,DC=ваш домен,DC=ваш домен"
 
 #Сервер AD
-$ADserver = "DC2019"
+$ADserver = "доменное имя вашего домена"
 
 Add-Type @"
     using System.Net;
