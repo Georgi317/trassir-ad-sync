@@ -20,7 +20,7 @@ Add-Type @"
 #удаляем модуль трассира
 Remove-Module TrassirModule 
 #импортируем модуль трасира
-Import-Module -Name C:\DSSL\Desktop\PowerShell\Trassir\TrassirModule.psm1 -Force
+Import-Module -Name C:\Укажите путь к модулю\TrassirModule.psm1 -Force
 
 $listOfServersUri = @(
     "https://ВАШ IP ИЛИ DNS регистратора Trassir:8080",
@@ -32,7 +32,7 @@ $trassirSDKpassword = "Пароль от SDK трассир, берется на
 #пользователи которых нельзя трогать
 $excludedUsers = @("Admin", "Script", "Operator", "Demo", "user_add", "robot.trassir") 
 
-#провер¤емый пользователь
+#проверяемый пользователь
 $changeUserName = "Login"
 
 #новый пароль
