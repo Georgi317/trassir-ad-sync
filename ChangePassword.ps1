@@ -27,7 +27,7 @@ $listOfServersUri = @(
 )
 
 #пароль на SDK
-$trassirSDKpassword = "Fsb8WncNc3oJWEmWOAQs"
+$trassirSDKpassword = "Пароль от SDK трассир, берется на регистраторе"
 
 #пользователи которых нельзя трогать
 $excludedUsers = @("Admin", "Script", "Operator", "Demo", "user_add", "robot.trassir") 
